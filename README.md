@@ -91,7 +91,7 @@ Through the Taegeuk dual-radix projection of 1-dimensional prime sequences, this
 <br> 
 
 ## 5. 구현 검증  
-* Rust 2024 상수 시간 구현 검증:  
+* Rust 상수 시간 구현 검증:  
    • Precision SAC (25,600회 측정, 0.200초): 평균 비트 변화율 50.0096%, 표준편차 5.0173% 기록 (네이티브 처리 속도 15.77 MB/s).  
    • 차분 공격 확산: 2라운드 만에 최소 해밍 무게(Min HW) 97, 활성 S-Box 59.98개에 도달하여 완전 포화(SATURATED) 상태를 달성하고 9배의 안전성 마진을 확보했다.  
 * 통계적 무작위성 검정: NIST SP 800-22 핵심 통계 검정 항목을 모두 통과했다.  

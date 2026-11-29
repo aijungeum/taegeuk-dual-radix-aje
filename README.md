@@ -38,13 +38,13 @@ To overcome the limitations of the single hexadecimal (2^4) model in our prior r
 <br>
 
 5. Experimental Verification  
-• Rust Constant-Time Implementation Verification:
-   • Precision SAC (25,600 trials, 0.200s): Recorded a mean bit flip rate of 50.0096% with a standard deviation of 5.0173% (native throughput: 15.77 MB/s).
-   • Differential Attack Diffusion: Reached a Minimum Hamming Weight (Min HW) of 97 and 59.98 active S-Boxes within 2 rounds, achieving full saturation (SATURATED) and securing a 9× safety margin.
+• Rust Constant-Time Implementation Verification:  
+   • Precision SAC (25,600 trials, 0.200s): Recorded a mean bit flip rate of 50.0096% with a standard deviation of 5.0173% (native throughput: 15.77 MB/s).  
+   • Differential Attack Diffusion: Reached a Minimum Hamming Weight (Min HW) of 97 and 59.98 active S-Boxes within 2 rounds, achieving full saturation (SATURATED) and securing a 9× safety margin.  
 • Statistical Randomness Testing: Passed all core statistical randomness tests under NIST SP 800-22.  
 <br>
 
-6. Conclusion
+6. Conclusion  
 
 Through the Taegeuk dual-radix projection of 1-dimensional prime sequences, this study elucidates the dynamics of the 2.25(9/4) floor bound and empirically validates it through a secure, GF(2^4) MDS-based constant-time sponge hash.  
 <br><br>
@@ -88,12 +88,11 @@ Through the Taegeuk dual-radix projection of 1-dimensional prime sequences, this
 * 18라운드 이중 진법 치환 및 코덱: 상수 시간 SWAR 연산과 4라운드 주기의 극성 반전을 수행하며, 해시 다이제스트는 17글자(AI정음 16자 + aje-base27 패리티 1자)로 무손실 인코딩된다.  
 <br> 
 
-## 5. 구현 검증
-* Rust 2024 상수 시간 구현 검증:
-   • Precision SAC (25,600회 측정, 0.200초): 평균 비트 변화율 50.0096%, 표준편차 5.0173% 기록 (네이티브 처리 속도 15.77 MB/s).
-   • 차분 공격 확산: 2라운드 만에 최소 해밍 무게(Min HW) 97, 활성 S-Box 59.98개에 도달하여 완전 포화(SATURATED) 상태를 달성하고 9배의 안전성 마진을 확보했다.
-* 통계적 무작위성 검정: NIST SP 800-22 핵심 통계 검정 항목을 모두 통과했다.
-
+## 5. 구현 검증  
+* Rust 2024 상수 시간 구현 검증:  
+   • Precision SAC (25,600회 측정, 0.200초): 평균 비트 변화율 50.0096%, 표준편차 5.0173% 기록 (네이티브 처리 속도 15.77 MB/s).  
+   • 차분 공격 확산: 2라운드 만에 최소 해밍 무게(Min HW) 97, 활성 S-Box 59.98개에 도달하여 완전 포화(SATURATED) 상태를 달성하고 9배의 안전성 마진을 확보했다.  
+* 통계적 무작위성 검정: NIST SP 800-22 핵심 통계 검정 항목을 모두 통과했다.  
 <br> 
 
 ## 6. 결론  

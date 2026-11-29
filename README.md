@@ -10,7 +10,9 @@ Date: November 29, 2026
 
 Abstract  
 
-Building upon the prior study "A Study on the 4-Dimensional Topological Structure and Dynamical Convergence of Prime Distribution: The KYG Hypothesis Based on AiJungEum Encoding" (riemann-kyg-aje-4d) and reinterpreting OpenAI's announcement ("The Matrix Multiplication Exponent Is Nine Fourths"), this paper proposes the "Taegeuk Dual-Radix Unified Model." In this model, the central temporal axis is defined as a continuous double helix of Taegeuk ternary balanced-trit ({-1, 0, +1}) equilibrium waves (3^3 = base-27)), coupled with the 16-bit character system AiJungEum (16^4) forming the spiral arms and recursive 1/4 compression. At the critical threshold where the spatial compression of denominator 4 (2^2)) and the temporal restoring force of numerator 9(3^2) reach equilibrium, a 2.25(9/4) floor bound is formed. Based on this architecture, we design and verify a 512-bit constant-time sponge hash (Taegeuk Dual-Radix Sponge) utilizing a GF(2^4) circulant MDS matrix (Branch Number = 5).  
+Building upon the prior study "A Study on the 4-Dimensional Topological Structure and Dynamical Convergence of Prime Distribution: The KYG Hypothesis Based on AiJungEum Encoding" (riemann-kyg-aje-4d) and reinterpreting OpenAI's announcement ("The Matrix Multiplication Exponent Is Nine Fourths"), this paper proposes the "Taegeuk Dual-Radix Unified Model." In this model, the central temporal axis is defined as a continuous double helix of Taegeuk ternary balanced-trit ({-1, 0, +1}) equilibrium waves (3^3 = base-27)), coupled with the 16-bit character system AiJungEum (16^4) forming the spiral arms and recursive 1/4 compression.  
+
+At the critical threshold where the spatial compression of denominator 4 (2^2)) and the temporal restoring force of numerator 9(3^2) reach equilibrium, a 2.25(9/4) floor bound is formed. Based on this architecture, we design and verify a 512-bit constant-time sponge hash (Taegeuk Dual-Radix Sponge) utilizing a GF(2^4) circulant MDS matrix (Branch Number = 5).  
 <br>
 
 1. Introduction  
@@ -65,7 +67,7 @@ Through the Taegeuk dual-radix projection of 1-dimensional prime sequences, this
 중심축 시간축의 정의를, 태극 3진법 균형 트릿(-1, 0, +1) 균형 파동(3^3 = 27진법)상태의 연속 2중나선으로 정의하고, 
 나선팔인 16비트 문자 체계 AI정음(16^4)과 재귀적 1/4 압축에  결합한 
 
-'태극 이중 진법 통합 모델'을 제시한다. 분모 4(2^2)의 공간 압축과 분자 9(3^2)의 시간 복원력이 평형을 이루는 임계 지점에서 2.25(9/4) 바닥 경계가 형성되며, 이를 바탕으로 GF(2^4) 순환 MDS 행렬(Branch Number = 5)을 적용한 512비트 상수 시간 스펀지 해시(Taegeuk Dual-Radix Sponge)를 설계·검증하였다.  
+'태극 이중 진법 통합 모델'을 제시한다. AI정음의 4개 자음 요소로 구성된 분모 4의 공간 압축과, aje-base27의 3진 트릿 3개(3×3)로 구성된 분자 9의 시간 복원력이 평형을 이루는 임계 지점에서 2.25(9/4) 바닥 경계가 형성되며, 이를 바탕으로 GF(2^4) 순환 MDS 행렬(Branch Number = 5)을 적용한 512비트 상수 시간 스펀지 해시(Taegeuk Dual-Radix Sponge)를 설계·검증하였다.  
 <br>
 
 ## 1. 서론  

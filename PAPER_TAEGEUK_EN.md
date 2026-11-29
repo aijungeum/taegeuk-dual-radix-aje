@@ -8,7 +8,9 @@ Date: November 29, 2026
 
 Abstract  
 
-Building upon the prior study "A Study on the 4-Dimensional Topological Structure and Dynamical Convergence of Prime Distribution: The KYG Hypothesis Based on AiJungEum Encoding" (riemann-kyg-aje-4d) and reinterpreting OpenAI's announcement ("The Matrix Multiplication Exponent Is Nine Fourths"), this paper proposes the "Taegeuk Dual-Radix Unified Model." In this model, the central temporal axis is defined as a continuous double helix of Taegeuk ternary balanced-trit ({-1, 0, +1}) equilibrium waves (3^3 = base-27)), coupled with the 16-bit character system AiJungEum (16^4) forming the spiral arms and recursive 1/4 compression. At the critical threshold where the spatial compression of denominator 4 (2^2)) and the temporal restoring force of numerator 9(3^2) reach equilibrium, a 2.25(9/4) floor bound is formed. Based on this architecture, we design and verify a 512-bit constant-time sponge hash (Taegeuk Dual-Radix Sponge) utilizing a GF(2^4) circulant MDS matrix (Branch Number = 5).  
+Building upon the prior study "A Study on the 4-Dimensional Topological Structure and Dynamical Convergence of Prime Distribution: The KYG Hypothesis Based on AiJungEum Encoding" (riemann-kyg-aje-4d) and reinterpreting OpenAI's announcement ("The Matrix Multiplication Exponent Is Nine Fourths"), this paper proposes the "Taegeuk Dual-Radix Unified Model." In this model, the central temporal axis is defined as a continuous double helix of Taegeuk ternary balanced-trit ({-1, 0, +1}) equilibrium waves (3^3 = base-27)), coupled with the 16-bit character system AiJungEum (16^4) forming the spiral arms and recursive 1/4 compression.  
+
+At the critical threshold where the spatial compression of denominator 4 (2^2)) and the temporal restoring force of numerator 9(3^2) reach equilibrium, a 2.25(9/4) floor bound is formed. Based on this architecture, we design and verify a 512-bit constant-time sponge hash (Taegeuk Dual-Radix Sponge) utilizing a GF(2^4) circulant MDS matrix (Branch Number = 5).  
 
 1. Introduction  
 

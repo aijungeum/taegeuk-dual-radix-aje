@@ -39,8 +39,8 @@ To overcome the limitations of the single hexadecimal (2^4) model in our prior r
 
 5. Experimental Verification  
 • Rust Constant-Time Implementation Verification:  
-   • Precision SAC (25,600 trials, 0.200s): Recorded a mean bit flip rate of 50.0096% with a standard deviation of 5.0173% (native throughput: 15.77 MB/s).  
-   • Differential Attack Diffusion: Reached a Minimum Hamming Weight (Min HW) of 97 and 59.98 active S-Boxes within 2 rounds, achieving full saturation (SATURATED) and securing a 9× safety margin.  
+   - Precision SAC (25,600 trials, 0.200s): Recorded a mean bit flip rate of 50.0096% with a standard deviation of 5.0173% (native throughput: 15.77 MB/s).  
+   - Differential Attack Diffusion: Reached a Minimum Hamming Weight (Min HW) of 97 and 59.98 active S-Boxes within 2 rounds, achieving full saturation (SATURATED) and securing a 9× safety margin.  
 • Statistical Randomness Testing: Passed all core statistical randomness tests under NIST SP 800-22.  
 <br>
 

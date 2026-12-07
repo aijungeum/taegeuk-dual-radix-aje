@@ -1,3 +1,6 @@
+/// AiJungEum Font
+///     https://github.com/aijungeum/font-aijungeum
+///
 /// cargo run --release
 mod cipher;
 

@@ -25,6 +25,7 @@ Description:
 
 Requirements:
   - Python 3.9+
+  - AiJungEum Font:  https://github.com/aijungeum/font-aijungeum 
 ================================================================================
 """
 

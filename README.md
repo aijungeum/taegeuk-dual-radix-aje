@@ -1,3 +1,4 @@
+taegeuk-dual-radix-aje
 
 Study on Taegeuk Dual-Radix (16^4 \times 3^3) Phase Convergence and the 2.25 (9/4) Exponent Floor Bound: From 4D Prime Dynamics to a Constant-Time MDS Sponge Hash  
 <br>
@@ -6,6 +7,8 @@ Author: KYG
 Email: aijungeum@gmail.com  
 Affiliation: https://aijungeum.com  
 Date: November 29, 2026  
+
+Papers: [한국어 논문](./PAPER_TAEGEUK_KO.md) | [English Paper](./PAPER_TAEGEUK_EN.md)  
 <br>
 
 Abstract  

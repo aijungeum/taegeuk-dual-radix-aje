@@ -1,4 +1,5 @@
 //! Constant-Time 512-bit Taegeuk Dual-Radix Sponge & AiJungEum Codec (Rust 2024 Edition)
+// AiJungEum: https://github.com/aijungeum/font-aijungeum
 
 use core::hint::black_box;
 use core::ptr::write_volatile;

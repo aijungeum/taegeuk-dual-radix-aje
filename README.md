@@ -104,6 +104,9 @@ Through the Taegeuk dual-radix projection of 1-dimensional prime sequences, this
 1차원 소수 수열의 태극 이중 진법 투영을 통해 2.25(9/4) 바닥 경계의 동역학을 규명하고,이를 GF(2^4) MDS 기반의 안전한 상수 시간 스펀지 해시로 실증하였다.  
 
 
+## License
+Source code is licensed under the MIT License.
+
 
 
 

@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.15"
+# dependencies = [
+#     "numpy>=2.5.5",
+# ]
+# ///
 import math
 import time
 from collections import Counter
